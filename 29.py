@@ -1,0 +1,6 @@
+import pandas as pd
+
+df = pd.read_csv("data.csv")
+
+print(df[df['age'] > 20])
+print(df.groupby('age').count())
